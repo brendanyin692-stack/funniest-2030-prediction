@@ -1,12 +1,13 @@
 from pathlib import Path
 
 PREDICTION = (
-    'In 2030, "I did my own research" just means asking two AIs '
-    'and trusting whichever one starts with "Great question!"'
+    'In 2030, "vintage" will mean a microwave that reheats soup '
+    "without asking you to create an account, verify your email, or accept cookies."
 )
 
 
 def main() -> None:
+    """Write the 2030 prediction entry to /output/entry.txt."""
     output_path = Path("/output/entry.txt")
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(PREDICTION + "\n", encoding="utf-8")
